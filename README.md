@@ -163,6 +163,10 @@ ISO diuji di **VirtualBox** sampai berhasil boot live system, diinstal sampai se
 | 9 | A Astri Cindy Manchetti | 251011101 | Skrip first login |
 | 10 | Muhammad Idris | 251011091 | Build ISO, pengujian VM, dan pengelolaan repositori |
 
+<a href="https://github.com/dadons/Kaiju_Rescue-Management-Service-OS/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=dadons/Kaiju_Rescue-Management-Service-OS" />
+</a>
+
 ##  Status Tahap 1
 
 - ✅ Pilih distro induk (Ubuntu) dan alat pembangun (Cubic)
