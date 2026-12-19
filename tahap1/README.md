@@ -12,5 +12,5 @@
 |------|-------|
 | Ukuran ISO | _4.5Gb_ |
 | SHA256 | _isi_ |
-| Tautan unduh | _isi_ |
+| Tautan unduh | [ISO](https://drive.google.com/drive/folders/1AsPlTzvWo855nE58H5B-9OSquB0XcDYt?usp=drive_link) |
 | Uji VirtualBox | live boot, install, boot dari disk |
