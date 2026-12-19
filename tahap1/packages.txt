@@ -1,0 +1,32 @@
+smartmontools         # cek kesehatan disk (SMART)
+testdisk              # pemulihan partisi dan berkas
+gddrescue             # salin data dari disk rusak
+fsarchiver            # backup dan restore filesystem
+gparted               # pengelola partisi grafis
+ntfs-3g               # akses disk NTFS (Windows)
+mdadm                 # RAID perangkat lunak
+lvm2                  # volume LVM
+cryptsetup            # disk terenkripsi LUKS
+hdparm                # informasi dan uji disk
+nvme-cli              # diagnostik SSD NVMe
+htop                  # pemantau proses
+strace                # pelacak system call
+tcpdump               # penangkap paket
+nmap                  # pemindai jaringan
+ncdu                  # analisis pemakaian disk
+memtester             # uji memori
+lsof                  # berkas yang dibuka proses
+xfce4                 # desktop ringan
+xfce4-goodies         # plugin panel (Whisker menu dll.)
+xfce4-terminal        # terminal desktop
+thunar-archive-plugin # kelola arsip di file manager
+lightdm               # display manager
+lightdm-gtk-greeter   # tampilan login
+xorg                  # server tampilan
+dbus-x11              # dukungan sesi desktop
+network-manager-gnome # pengaturan jaringan grafis
+gvfs-backends         # akses perangkat di file manager
+plymouth              # layar boot
+plymouth-themes       # tema layar boot
+zenity                # dialog untuk skrip first login
+language-pack-id      # bahasa Indonesia
