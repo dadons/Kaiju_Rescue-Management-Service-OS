@@ -1,0 +1,4 @@
+buildroot/
+buildroot-*.tar.gz
+*.iso
+*.ext4
