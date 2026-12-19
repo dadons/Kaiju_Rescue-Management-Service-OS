@@ -10,7 +10,7 @@
 ## Hasil
 | Item | Nilai |
 |------|-------|
-| Ukuran ISO | _isi_ |
+| Ukuran ISO | _4.5Gb_ |
 | SHA256 | _isi_ |
 | Tautan unduh | _isi_ |
 | Uji VirtualBox | live boot, install, boot dari disk |
