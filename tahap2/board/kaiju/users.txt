@@ -1,0 +1,1 @@
+kaiju -1 kaiju -1 =kaiju /home/kaiju /bin/sh - Pengguna Kaiju
