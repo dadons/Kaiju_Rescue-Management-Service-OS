@@ -1,0 +1,1 @@
+source "$BR2_EXTERNAL_KAIJU_PATH/package/top-mem/Config.in"
