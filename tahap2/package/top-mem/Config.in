@@ -1,0 +1,5 @@
+config BR2_PACKAGE_TOP_MEM
+    bool "top-mem"
+    depends on BR2_LINUX_KERNEL
+    help
+      Modul kernel /proc/top_mem dan program uji test_top_mem.
