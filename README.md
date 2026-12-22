@@ -276,7 +276,9 @@ Fitur berikut dimatikan lewat [linux-fragment.config](tahap2/board/kaiju/linux-f
 | 9 | A Astri Cindy Manchetti | 251011101 | `08-first-login.sh` | `run.sh`, pengukuran |
 | 10 | Muhammad Idris | 251011091 | `build-kaiju.sh`, build ISO | `top_mem.c` |
 
-Penggunaan alat bantu AI dideklarasikan di laporan.
+<a href="https://github.com/dadons/Kaiju_Rescue-Management-Service-OS/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=dadons/Kaiju_Rescue-Management-Service-OS" />
+</a>
 
 ## Lisensi
 
